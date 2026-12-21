@@ -36,7 +36,7 @@ Assets/
 
 ## 性能对比
 
-测试方法：每帧生成 100 个 Cube，持续 200 帧，传统方式（Instantiate/Destroy）对比对象池。环境：Unity Editor，[你的机器型号]，Deep Profile 关闭。
+测试方法：每帧生成 100 个 Cube，持续 200 帧，传统方式（Instantiate/Destroy）对比对象池。环境：Unity Editor，[Mac Pro M5]，Deep Profile 关闭。
 
 | 指标 | Instantiate/Destroy | 对象池 |
 |---|---|---|
